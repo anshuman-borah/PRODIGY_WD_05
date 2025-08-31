@@ -57,5 +57,8 @@ weather-app/
 │── preview.png
 └── README.md
 
+
+
+
 📸 Preview
 ![Weather App Preview](preview.png)
